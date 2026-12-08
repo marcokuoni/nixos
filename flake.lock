@@ -10,12 +10,12 @@
       },
       "locked": {
         "lastModified": 1795632766,
-        "narHash": "sha256-8JgJNCVxFDdknzNjEIxktY4EssGQQHFNVBkJT1T98WA=",
-        "path": "/home/progressio/ost/git/vendor-and-language-independent-hardware-abstraction-layer/waa-compiler/data",
+        "narHash": "sha256-jQFH6Cj7xAm7EcXFEa+jhTdbe8RLgd9K4Zmh0j6NBdk=",
+        "path": "/home/progressio/ost/git/vendor-and-language-independent-hardware-abstraction-layer/waa-compiler",
         "type": "path"
       },
       "original": {
-        "path": "/home/progressio/ost/git/vendor-and-language-independent-hardware-abstraction-layer/waa-compiler/data",
+        "path": "/home/progressio/ost/git/vendor-and-language-independent-hardware-abstraction-layer/waa-compiler",
         "type": "path"
       }
     },
@@ -67,7 +67,7 @@
       },
       "locked": {
         "lastModified": 1794159279,
-        "narHash": "sha256-dCqPEN6kjeAMQIsTUIiBr6HI9C9hPk5Dkhq8W+EZUpQ=",
+        "narHash": "sha256-qr3Mr67MM1AYsL8j4oAFHaoYD9/6gPura6By2HFfWJg=",
         "path": "/home/progressio/ost/git/go2/devvm/data/go2_infi",
         "type": "path"
       },

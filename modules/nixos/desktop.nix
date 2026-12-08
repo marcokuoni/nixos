@@ -13,6 +13,9 @@
 
   # stores secrets, SSH keys, VPN passwords; unlocked at login (security.nix)
   services.gnome.gnome-keyring.enable = true;
+  # TLS backend for GLib/GTK apps (VPN login window, WebKit, etc.).
+  # GNOME enables this automatically; niri doesn't.
+  services.gnome.glib-networking.enable = true;
 
   # portals let apps open file pickers, share the screen, take screenshots
   xdg.portal = {

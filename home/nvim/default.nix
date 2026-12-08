@@ -274,6 +274,7 @@ in
       clippy
 
       # Haskell
+      ghc # HLS needs the GHC it was built for, on PATH
       haskell-language-server
       hlint
       haskellPackages.fourmolu
